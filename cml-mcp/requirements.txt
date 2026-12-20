@@ -1,3 +1,0 @@
-mcp
-virl2-client
-python-dotenv
